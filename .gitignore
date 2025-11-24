@@ -3,6 +3,18 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+/playwright/Playwright_best_practices.pdf
+/playwright/Playwright_learning.docx
+/playwright/Playwright_intro.png
+
 
 # Playwright
 /playwright/.auth/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
