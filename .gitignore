@@ -3,9 +3,9 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
-/playwright/Playwright_best_practices.pdf
-/playwright/Playwright_learning.docx
-/playwright/Playwright_intro.png
+Playwright_best_practices.pdf
+Playwright_learning.docx
+Playwright_intro.png
 
 
 # Playwright
